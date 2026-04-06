@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>alka locks</title>
+  <!-- Site Icons -->
+  <link rel="shortcut icon" href="images/FAVICON.png" />
+  <!-- Bootstrap -->
+  <link href="css/font-awesome.css" rel="stylesheet" />
+  <!-- Pogo Slider -->
+  <link rel="stylesheet" href="css/pogo-slider.min.css" />
+  <!-- Owl Stylesheets -->
+  <link rel="stylesheet" href="css/owl.carousel.min.css" />
+
+  <!-- <link href="css/bs-4.6.0.css" rel="stylesheet" /> -->
+
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet" />
+
+  <!-- Animation -->
+  <link href="css/animate.min.css" rel="stylesheet" />
+
+  <!-- Style Sheet -->
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="./css/output.css" rel="stylesheet" />
+  <!-- Responsive -->
+  <link href="css/responsive.css" rel="stylesheet" />
+  <link href="css/fonts.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- Header Section  -->
+  <div id="home" style="background-image: url('images/banner-img.jpg');"
+    class="relative bg-cover bg-center bg-no-repeat">
+
+    <div class="absolute inset-0 bg-black/70"></div>
+
+    <div class="relative z-10">
+
+      <!-- Navbar -->
+      <header class="absolute w-full z-50">
+        <div class="container px-6 py-5 flex justify-between items-center">
+
+          <div class="lg:flex lg:items-center lg:justify-between lg:w-full lg:gap-x-20">
+            <img src="images/logo.png" class="lg:max-w-[120px] " />
+
+            <!-- MOBILE HAMBURGER -->
+            <button onclick="toggleMenu()" class="hidden lg:block">
+              <i class="fa fa-bars text-w-1 text-md cursor-pointer"></i>
+            </button>
+          </div>
+
+          <nav class="lg:hidden nav-glow relative flex space-x-8 font-inter text-white">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#featured" class="nav-link">Products</a>
+            <a href="#industries" class="nav-link">Industries</a>
+            <a href="#quality-control" class="nav-link">Quality</a>
+            <a href="#contact" class="nav-link">Contact</a>
+          </nav>
+
+          <button class="lg:hidden btn-p !py-[10px] !px-[20px] md:!py-[7px] md:!px-[12px]">
+            Contact Us
+          </button>
+
+        </div>
+      </header>
+
+      <!-- MOBILE SIDEBAR -->
+      <div id="mobileMenu" class="fixed top-0 right-0 h-full w-full bg-s-1 text-w-1
+           transform translate-x-full transition-transform duration-300 z-50">
+        <!-- Close Button -->
+        <button onclick="toggleMenu()" class="absolute top-4 right-4 text-sm cursor-pointer">
+          <i class="fa fa-times" aria-hidden="true"></i>
+        </button>
+
+        <ul class="flex flex-col gap-6 mt-20 px-6 text-sm">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#featured">Products</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#quality-control">Quality</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li>
+            <a href="#contact" class="block btn-p w-full !rounded-3xl">
+              Contact Us
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Hero Section -->
+      <section class="md:text-center container relative h-screen flex items-center text-w-1">
+        <div class="relative pt-12">
+
+          <span class="bg-[#0497da]/15 border border-white/10 px-4 py-2 rounded-full text-sm font-grotesk font-bold">
+            Since 1971 – ISO 9001:2015 Certified
+          </span>
+
+          <h1 class="mt-6 font-grotesk text-[58px] lg:text-[40px] md:text-[30px] leading-tight font-bold text-w-1">
+            Industrial Security <br> Built to Last
+          </h1>
+
+          <h4 class="mt-4 font-inter max-w-2xl text-w-1">
+            Manufacturing industrial locks, hardware, tools & measuring instruments.
+            Trusted across U.K., USA, South Africa, Saudi Arabia etc.
+          </h4>
+
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#" class="btn-p">
+              Explore Products →
+            </a>
+
+            <a href="#" class="btn-outline">
+              Learn More
+            </a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Bottom Stats Section -->
+      <section class="relative py-6">
+
+        <div class="absolute inset-0 bg-black/70"></div>
+
+        <div class="relative z-10 container px-6 grid grid-cols-4 md:grid-cols-2 gap-8 sm:gap-5 text-center text-white">
+
+          <div>
+            <div class="text-[24px] md:text-[18px] font-bold font-grotesk">53+</div>
+            <h6 class="mt-2 text-w-1 !tracking-[2px] !mb-0">YEARS OF LEGACY</h6>
+          </div>
+
+          <div>
+            <div class="text-[24px] md:text-[18px] font-bold font-grotesk">500+</div>
+            <h6 class="mt-2 text-w-1 !tracking-[2px] !mb-0">PRODUCT VARIANTS</h6>
+          </div>
+
+          <div>
+            <div class="text-[24px] md:text-[18px] font-bold font-grotesk">10+</div>
+            <h6 class="mt-2 text-w-1 !tracking-[2px] !mb-0">COUNTRIES SERVED</h6>
+          </div>
+
+          <div>
+            <div class="text-[24px] md:text-[18px] font-bold font-grotesk">ISO</div>
+            <h6 class="mt-2 text-w-1 !tracking-[2px] !mb-0">9001:2015 CERTIFIED</h6>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!---- Trusted Industries ---->
+  <section class="py-11 border-y border-[#ececec] bg-w-1 overflow-hidden">
+
+    <h6 class="text-center text-xs text-[#555555] mb-[18px] font-semibold">
+      TRUSTED BY LEADING INDUSTRIES
+    </h6>
+
+    <div class="relative w-full overflow-hidden">
+
+      <!-- Moving Track -->
+      <div class="flex gap-12 whitespace-nowrap animate-marquee">
+
+        <!-- First Set -->
+        <div class="flex gap-12 text-[#b7b7b7] text-md">
+          <span>Adani Ports</span>
+          <span>JSW Steel</span>
+          <span>Tata Steel</span>
+          <span>Godrej</span>
+          <span>Mahindra</span>
+          <span>L&T</span>
+          <span>Ashok Leyland</span>
+          <span>BHEL</span>
+          <span>Indian Railways</span>
+          <span>SAI</span>
+        </div>
+
+        <!-- Duplicate Set (important for loop) -->
+        <div class="flex gap-12 text-[#b7b7b7] text-md">
+          <span>Adani Ports</span>
+          <span>JSW Steel</span>
+          <span>Tata Steel</span>
+          <span>Godrej</span>
+          <span>Mahindra</span>
+          <span>L&T</span>
+          <span>Ashok Leyland</span>
+          <span>BHEL</span>
+          <span>Indian Railways</span>
+          <span>SAI</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Tailwind Custom Animation -->
+  <style>
+    @keyframes marquee {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .animate-marquee {
+      width: max-content;
+      animation: marquee 15s linear infinite;
+    }
+
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+  </style>
+
+
+  <!-- Browse Category -->
+  <section id="browse" class="container my-sec">
+
+    <div class="flex items-start justify-between mb-10">
+      <div>
+        <h6 class="text-p-1 font-semibold mb-2">
+          PRODUCT RANGE
+        </h6>
+        <h2 class="font-bold font-grotesk !mb-0 text-b-1">
+          Browse by Category
+        </h2>
+      </div>
+
+      <a href="#" id="toggleCategories" class="text-sm text-b-2 hover:text-p-1 font-medium">
+        View All Categories ↗
+      </a>
+    </div>
+
+
+    <!-- Cards -->
+    <div class="browse-grid">
+
+      <!-- Card -->
+      <div class="cursor-pointer group">
+        <div class="browse-image">
+          <img src="images/browse-img1.png" />
+        </div>
+
+        <div class="browse-header">
+          <h3 class="browse-title">Cam & Panel Locks</h3>
+          <span class="browse-variant">120+ Variants</span>
+        </div>
+
+        <p class="browse-desc">
+          Zinc die casting body with chrome plating for electric panels & enclosures
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="cursor-pointer group">
+        <div class="browse-image">
+          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=900" />
+        </div>
+
+        <div class="browse-header">
+          <h3 class="browse-title">Hinges</h3>
+          <span class="browse-variant">15+ Variants</span>
+        </div>
+
+        <p class="browse-desc">
+          Industrial grade hinges for panels, cabinets & enclosures
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="cursor-pointer group">
+        <div class="browse-image">
+          <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=900" />
+        </div>
+
+        <div class="browse-header">
+          <h3 class="mt-2">Genset Locks</h3>
+          <span class="browse-variant">10+ Variants</span>
+        </div>
+
+        <p class="browse-desc">
+          Specialized locking solutions for generator sets & power equipment
+        </p>
+      </div>
+
+      <!-- Card -->
+      <div class="cursor-pointer group hidden extra-card">
+        <div class="browse-image">
+          <img src="images/browse-img1.png" />
+        </div>
+
+        <div class="browse-header">
+          <h3 class="mt-2">Cam & Panel Locks</h3>
+          <span class="browse-variant">120+ Variants</span>
+        </div>
+
+        <p class="browse-desc">
+          Zinc die casting body with chrome plating for electric panels & enclosures
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="cursor-pointer group hidden extra-card">
+        <div class="browse-image">
+          <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?q=80&w=900" />
+        </div>
+
+        <div class="browse-header">
+          <h3 class="mt-2">Hinges</h3>
+          <span class="browse-variant">15+ Variants</span>
+        </div>
+
+        <p class="browse-desc">
+          Industrial grade hinges for panels, cabinets & enclosures
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="cursor-pointer group hidden extra-card">
+        <div class="browse-image">
+          <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=900" />
+        </div>
+
+        <div class="browse-header">
+          <h3 class="mt-2">Genset Locks</h3>
+          <span class="browse-variant">10+ Variants</span>
+        </div>
+
+        <p class="browse-desc">
+          Specialized locking solutions for generator sets & power equipment
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Products Section-->
+  <section id="featured" class="my-sec bg-[#f9f9f9]">
+
+    <div class="container">
+
+      <div class="text-center mb-10 ">
+        <h6 class="font-semibold text-p-1 !mb-1">
+          Featured
+        </h6>
+
+        <h2>
+          Top Products
+        </h2>
+
+        <p class="text-b-2 max-w-lg mx-auto">
+          Our most popular security solutions, trusted by thousands
+          of businesses worldwide.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-4 sm:grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- Product Card -->
+        <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+
+          <div class="relative">
+            <img src="images/product-img1.jpg"
+              class="w-full object-cover group-hover:scale-105 transition duration-300" />
+
+            <span class="absolute top-4 left-4 btn-p2">
+              Best Seller
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h6 class="font-semibold text-b-2 !mb-1">
+              Cam & Panel Lock
+            </h6>
+
+            <h3 class="text-lg font-bold text-b-1 font-grotesk !mb-1">
+              AI-01 Cam Lock
+            </h3>
+
+            <p class="text-b-2">
+              Zinc Die Casting, Chrome Plated
+            </p>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+
+          <div class="relative">
+            <img src="images/product-img2.jpg"
+              class="w-full object-cover group-hover:scale-105 transition duration-300" />
+
+            <span class="absolute top-4 left-4 btn-p2">
+              Industrial
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h6 class="font-semibold text-b-2 !mb-1">
+              Panel Lock
+            </h6>
+
+            <h3 class="text-lg font-bold text-b-1 font-grotesk !mb-1">
+              AI-07 T-Handle Lock
+            </h3>
+
+            <p class="text-b-2">
+              Zinc Die Casting, Chrome/Black
+            </p>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+
+          <div class="relative">
+            <img src="images/product-img3.jpg"
+              class="w-full object-cover group-hover:scale-105 transition duration-300" />
+
+            <span class="absolute top-4 left-4 btn-p2">
+              Heavy Duty
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h6 class="font-semibold text-b-2 !mb-1">
+              Genset Lock
+            </h6>
+
+            <h3 class="text-lg font-bold text-b-1 font-grotesk !mb-1">
+              AI-304 Genset Lock
+            </h3>
+
+            <p class="text-b-2">
+              Stainless Steel, Flush Mount
+            </p>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="bg-white rounded-2xl shadow-md hover:shadow-xl transition duration-300 overflow-hidden group">
+
+          <div class="relative">
+            <img src="images/product-img4.jpg"
+              class="w-full object-cover group-hover:scale-105 transition duration-300" />
+
+            <span class="absolute top-4 left-4 btn-p2">
+              Premium
+            </span>
+          </div>
+
+          <div class="p-6">
+            <h6 class="font-semibold text-b-2 !mb-1">
+              Industrial Hinge
+            </h6>
+
+            <h3 class="text-lg font-bold text-b-1 font-grotesk !mb-1">
+              AI-201 Hinge
+            </h3>
+
+            <p class="text-b-2">
+              Steel, Heavy Duty
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-14">
+        <a href="catalogue.html" class="catalogue-btn">
+          View Full Catalogue
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- About Section  -->
+  <section id="about" class="flex justify-center items-center my-sec">
+    <section class="container rounded-2xl">
+      <div class="grid grid-cols-2 lg:grid-cols-1 gap-16 items-center md:gap-10 md:items-center">
+
+        <div>
+          <img src="images/about-img.jpg" class="rounded-2xl shadow-lg w-full h-full object-cover">
+        </div>
+
+        <div class="md:text-center">
+          <h6 class="font-semibold text-p-1 !mb-1">
+            ABOUT ALKA INDUSTRIES
+          </h6>
+
+          <h2 class="font-bold text-b-1 font-grotesk !mb-1 leading-tight">
+            Engineering Excellence <br>
+            <span class="text-[#8b8e8f]">Since 1971</span>
+          </h2>
+
+          <p class="text-b-2 mt-5 leading-relaxed">
+            ALKA INDUSTRIES — The journey began over five decades ago when our founder,
+            Mr. S.K. Jain, started operations with just eight workers in a modest factory.
+            Today, ALKA has grown into a trusted name manufacturing industrial locks,
+            door fittings, electric panel & generator locks, hardware components, and hand
+            & measuring tools.
+          </p>
+
+          <p class="text-b-2 mt-3 leading-relaxed">
+            Now under its third generation, ALKA has diversified into manufacturing and export
+            of Hand and Measuring Tools — adding squares, wrenches, pliers, hammers,
+            gauges, calipers, and precision instruments to its portfolio.
+          </p>
+
+          <p class="!my-[10px] font-semibold text-b-2 font-grotesk">
+            ALKA HAS NO COMPROMISE WITH QUALITY
+          </p>
+
+          <!-- Stats Section -->
+          <div class="flex gap-12 mt-6">
+
+            <div>
+              <h3 class="text-[30px] font-bold font-grotesk text-b-1 !mb-0 counter" data-target="53">0</h3>
+              <p class="">Years Legacy</p>
+            </div>
+
+            <div>
+              <h3 class="text-[30px] font-bold font-grotesk text-b-1 !mb-0 counter" data-target="10">0</h3>
+              <p class="">Countries</p>
+            </div>
+
+            <div>
+              <h3 class="text-[30px] font-bold font-grotesk text-b-1 !mb-0">ISO</h3>
+              <p class="">9001:2015</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </section>
+
+  <!-- Industries Section -->
+  <section id="industries" class="my-sec">
+
+    <div class="container">
+
+      <div class="text-center mb-10 ">
+        <h6 class="font-semibold text-p-1 !mb-1">
+          Industries
+        </h6>
+
+        <h2>
+          Built for Every Sector
+        </h2>
+
+        <p class="text-b-2 max-w-lg mx-auto">
+          From construction sites to power plants, our security solutions
+          protect critical infrastructure worldwide.
+        </p>
+      </div>
+
+      <!-- Grid -->
+      <div class="industries-grid">
+
+        <!-- Card -->
+        <div class="industry-card">
+          <div class="industry-icon">
+            <img src="images/industrie-icon1.png" alt="icon">
+          </div>
+          <h3>Electric Panels</h3>
+          <p>
+            Cam locks & panel locks for switchgear & control panels
+          </p>
+        </div>
+
+        <div class="industry-card active">
+          <div class="industry-icon">
+            <img src="images/industrie-icon2.png" alt="icon">
+          </div>
+          <h3>Generator Sets</h3>
+          <p>
+            Specialized genset locks for DG enclosures & power equipment
+          </p>
+        </div>
+
+        <div class="industry-card ">
+          <div class="industry-icon">
+            <img src="images/industrie-icon3.png" alt="icon">
+          </div>
+          <h3>Industrial Cabinets</h3>
+          <p>
+            Hinges, handles & locks for server racks & storage cabinets
+          </p>
+        </div>
+
+        <div class="industry-card ">
+          <div class="industry-icon">
+            <img src="images/industrie-icon4.png" alt="icon">
+          </div>
+          <h3>Automobile & EV</h3>
+          <p>
+            Precision die-cast locks for automotive & electric vehicle parts
+          </p>
+        </div>
+
+        <div class="industry-card">
+          <div class="industry-icon">
+            <img src="images/industrie-icon5.png" alt="icon">
+          </div>
+          <h3>Construction</h3>
+          <p>Door fittings, hardware & security locks for building projects</p>
+        </div>
+
+        <div class="industry-card">
+          <div class="industry-icon">
+            <img src="images/industrie-icon6.png" alt="icon">
+          </div>
+          <h3>Export Markets</h3>
+          <p>
+            Products exported to U.K., USA, South Africa & more
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Section -->
+  <section id="quality-control" class="my-sec bg-s-1 text-w-1">
+
+    <div class="container">
+
+      <div class="why-grid">
+
+        <!-- Left Content -->
+        <div class="lg:col-span-12 col-span-5">
+          <h6 class="text-p-1 font-bold">Why Alka</h6>
+
+          <h2 class="text-w-1">
+            Built on Trust, <br>
+            <span class="text-[#8b8e8f]">Backed by Quality</span>
+          </h2>
+
+          <p class="text-w-1 max-w-md">
+            Every ALKA lock undergoes rigorous quality testing to meet
+            international standards. Our dedication to excellence
+            is why leading industries trust us.
+          </p>
+        </div>
+
+        <!-- Right Feature Buttons -->
+        <div class="why-features lg:col-span-12 col-span-7">
+          <div>
+
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              25+ years of manufacturing expertise
+            </div>
+
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              Exporting to 30+ countries globally
+            </div>
+
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              State-of-the-art testing laboratory
+            </div>
+
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              Competitive pricing with bulk discounts
+            </div>
+          </div>
+          <div>
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              ISO 9001:2015 certified facilities
+            </div>
+
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              500+ product variants in catalog
+            </div>
+
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              Custom OEM & private labeling
+            </div>
+
+            <div class="feature-btn">
+              <span class="feature-icon">✔</span>
+              Dedicated after-sales support
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Manufacturing Section -->
+  <section id="manufacturing" class="my-sec">
+
+    <div class="container">
+
+      <div class="text-center mb-10 ">
+        <h6 class="font-semibold text-p-1 !mb-1">
+          Manufacturing Excellence
+        </h6>
+
+        <h2>
+          Precision at Every Stage
+        </h2>
+
+        <p class="text-b-2 max-w-lg mx-auto">
+          Our manufacturing process combines traditional craftsmanship with cutting-edge technology.
+        </p>
+      </div>
+
+      <!-- Grid -->
+      <div class="manufacturing-grid">
+
+        <!-- Card-1 -->
+        <div class="manufacturing-card">
+          <div class="industry-icon">
+            <img src="images/icon-1.png" alt="icon">
+          </div>
+          <h3>CNC Machining</h3>
+          <p>
+            Modern CNC machining & pressure die casting for zinc & brass components
+          </p>
+        </div>
+
+        <!-- Card-2 -->
+        <div class="manufacturing-card active">
+          <div class="industry-icon">
+            <img src="images/icon-2.png" alt="icon">
+          </div>
+          <h3>Material Testing</h3>
+          <p>
+            Metallurgical analysis ensuring quality of zinc die casting & steel
+          </p>
+        </div>
+
+        <!-- Card-3 -->
+        <div class="manufacturing-card ">
+          <div class="industry-icon">
+            <img src="images/icon-3.png" alt="icon">
+          </div>
+          <h3>Precision Finishing</h3>
+          <p>
+            Chrome plating, black powder coating & zinc blue finishing processes
+          </p>
+        </div>
+
+        <!-- Card-4 -->
+        <div class="manufacturing-card ">
+          <div class="industry-icon">
+            <img src="images/icon-4.png" alt="icon">
+          </div>
+          <h3>Quality Inspection</h3>
+          <p>
+            100% output inspection to meet international export standards
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section id="cta" class="container">
+
+    <div class=" bg-p-1 rounded-3xl text-center shadow-lg py-20 md:py-12 px-5">
+
+      <h2 class="text-[52px] sm:text-[24px] lg:text-[40px] text-w-1">
+        Ready to Secure <br class=" md:hidden">
+        Your Operations?
+      </h2>
+
+      <p class="text-w-1">
+        Get in touch for custom quotes, bulk orders, OEM manufacturing,
+        or to <br class=" md:hidden"> discuss your export requirements. Call +91 9897547011.
+      </p>
+
+      <div class="flex sm:flex-row justify-center items-center gap-2.5 mt-10">
+
+        <a href="#" class="btn-p !bg-w-1 !text-b-1">
+          Request a Quote →
+        </a>
+
+        <a href="#" class="btn-outline !text-w-1">
+          Contact Us
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer-section">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Column 1 -->
+        <div class="footer-about">
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="ALKA Locks">
+          </div>
+          <p class="text-xs text-g-2">
+            A Division of ALKA Industries. Manufacturing industrial locks,
+            hardware, hand tools & measuring instruments since 1971.
+            ISO 9001:2015 certified.
+          </p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-links">
+          <h5>Products</h5>
+          <ul>
+            <li><a href="#browse">Cam & Panel Locks</a></li>
+            <li><a href="#browse">Hinges</a></li>
+            <li><a href="#browse">Genset Locks</a></li>
+            <li><a href="#browse">Hand Tools</a></li>
+            <li><a href="#browse">Measuring Tools</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-links">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#manufacturing">Manufacturing</a></li>
+            <li><a href="#quality-control">Quality Control</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-contact">
+          <h5>Contact</h5>
+
+          <div class="contact-item">
+            <a href="#">
+              <img src="images/location.png" alt="location" class="w-6"> 19/37, Jain Puri, Agra Road<br>
+              Aligarh - 202 001
+            </a>
+          </div>
+
+          <div class="contact-item flex items-start gap-3">
+
+            <img src="images/phone.png" alt="phone" class="w-6 -mt-[3px]">
+
+            <div class="flex gap-1">
+              <a href="tel:+9897547011">
+                9897547011,
+              </a>
+              <a href="tel:+9897547013">
+                9897547013
+              </a>
+            </div>
+
+          </div>
+
+          <div class="contact-item">
+            <a href="mailto:alklocks2008@gmail.com">
+              <img src="images/envelope.png" alt="envelope" class="w-6"> alklocks2008@gmail.com
+          </div>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom">
+        <p class="text-xs !mb-0">© 2026 ALKA Locks. All rights reserved.</p>
+
+        <div class="footer-policy">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <!-- <a href="#" id="scroll-to-top" class="bttop"><i class="fa fa-angle-up"></i></a> -->
+
+  <!-- Js -->
+  <!-- <script src="https://code.jquery.com/jquery-3.4.1.js"></script> -->
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById("mobileMenu");
+      menu.classList.toggle("translate-x-full");
+    }
+  </script>
+
+  <!-- View All Categories script -->
+  <script>
+    const toggleBtn = document.getElementById("toggleCategories");
+    const extraCards = document.querySelectorAll(".extra-card");
+
+    let isOpen = false;
+
+    toggleBtn.addEventListener("click", function (e) {
+      e.preventDefault();
+
+      extraCards.forEach(card => {
+        card.classList.toggle("hidden");
+      });
+
+      if (!isOpen) {
+        toggleBtn.textContent = "Show Less ↗";
+      } else {
+        toggleBtn.textContent = "View All Categories ↗";
+      }
+
+      isOpen = !isOpen;
+    });
+  </script>
+
+  <!-- Counter Animation Script -->
+  <script>
+    const counters = document.querySelectorAll(".counter");
+
+    counters.forEach(counter => {
+      counter.innerText = "0";
+
+      const target = +counter.getAttribute("data-target");
+      const duration = 3000; // total time 3 second
+      const increment = target / (duration / 30);
+
+      function updateCounter() {
+        const count = +counter.innerText;
+
+        if (count < target) {
+          counter.innerText = Math.ceil(count + increment);
+          setTimeout(updateCounter, 30);
+        } else {
+          counter.innerText = target + "+";
+        }
+      }
+
+      updateCounter();
+    });
+  </script>
+
+
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script src="js/jquery.pogo-slider.min.js"></script>
+  <script src="js/owl.carousel.js"></script>
+
+  <script src="js/main.js"></script>
+
+  <script src="js/app.js"></script>
+  <script src="js/jquery.inview.js"></script>
+</body>
+
+</html>
